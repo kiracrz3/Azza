@@ -23,11 +23,11 @@ const CONFIG = {
 
   finalPhoto: "final.jpg",      // الصورة اللي بتظهر بعد الألعاب النارية
 
-  song: "song.mp3?v=4",      // ملف الأغنية (حط ملفك بنفس الاسم في نفس الفولدر)
+  song: "song.mp3?v=6",      // ملف الأغنية (حط ملفك بنفس الاسم في نفس الفولدر)
 
   photos: [                     // الألبوم بالترتيب — صورة، أو صورة عريضة { src: "2.jpg", fit: true }
+    { src: "0.jpg", fit: true },
     "1.jpg",
-    { src: "2.jpg", fit: true },
     "3.jpg",
     "4.jpg",
     "5.jpg",
